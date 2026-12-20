@@ -1,0 +1,17 @@
+/.local/
+**/__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.log
+*.onnx
+*.gguf
+*.npy
+*.pem
+*.key
+.env*
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

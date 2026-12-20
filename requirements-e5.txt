@@ -1,0 +1,4 @@
+# Perfil opcional utilizado na avaliação em Python 3.12.
+numpy==2.3.5
+onnxruntime==1.32.0
+tokenizers==0.22.2
