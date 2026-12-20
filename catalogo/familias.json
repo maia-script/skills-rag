@@ -1,0 +1,532 @@
+{
+  "conselho-decisao": {
+    "titulo": "Decidir entre alternativas sob incerteza",
+    "principal": "council",
+    "membros": [
+      "council",
+      "ecc-council"
+    ],
+    "passos": [
+      "Formule uma pergunta de decisão e defina o custo de uma escolha errada.",
+      "Compare cada opção pelos mesmos critérios. Separe o argumento mais forte a favor da objeção mais difícil.",
+      "Escolha uma opção, registre a divergência e defina a evidência que mudaria a escolha. Mantenha o registro local até haver permissão de compartilhar."
+    ],
+    "escolha": {
+      "council": "Discussão estruturada de uma decisão com posições divergentes. Exige chamada explícita.",
+      "ecc-council": "A mesma dinâmica na distribuição ECC para outro cliente. Confira a política do cliente antes de ativar."
+    },
+    "validacao": "O registro permite reconstruir a decisão e identificar um motivo concreto para revê-la."
+  },
+  "plano-persistente": {
+    "titulo": "Retomar uma tarefa com um plano local",
+    "principal": "planning-with-files",
+    "membros": [
+      "planning-with-files",
+      "planning-with-files-ar",
+      "planning-with-files-de",
+      "planning-with-files-es",
+      "planning-with-files-zh",
+      "planning-with-files-zht",
+      "secure-planning-with-files"
+    ],
+    "passos": [
+      "Verifique o idioma, a pasta permitida e a existência de um plano anterior do mesmo projeto.",
+      "Defina entregas pequenas, cada uma com teste ou evidência. Separe descobertas de decisões e de trabalho pendente.",
+      "Ao parar, registre o último resultado observado, arquivos modificados e a próxima ação. Não habilite automações de histórico ao consultar a skill."
+    ],
+    "escolha": {
+      "planning-with-files": "Plano padrão com etapas, descobertas e histórico local.",
+      "planning-with-files-ar": "Operador e artefatos de planejamento em árabe.",
+      "planning-with-files-de": "Documentação de progresso em alemão.",
+      "planning-with-files-es": "Planejamento e acompanhamento em espanhol.",
+      "planning-with-files-zh": "Plano em chinês simplificado.",
+      "planning-with-files-zht": "Plano em chinês tradicional.",
+      "secure-planning-with-files": "Linux com isolamento por identificador e sem reaproveitar históricos de sessões. Verifique o ambiente específico."
+    },
+    "validacao": "Uma segunda sessão identifica o que já passou nos testes e consegue retomar a etapa pendente sem repetir o trabalho."
+  },
+  "entrevista-plano": {
+    "titulo": "Esclarecer objetivos e testar um plano",
+    "principal": "interview-me",
+    "membros": [
+      "interview-me",
+      "grill-me",
+      "grilling",
+      "grill-with-docs"
+    ],
+    "passos": [
+      "Reúna as respostas que o contexto já fornece e escreva o critério de sucesso.",
+      "Ordene as dúvidas pelo impacto na solução. Pergunte uma de cada vez e mostre qual decisão depende da resposta.",
+      "Teste a alternativa preferida com um contraexemplo e documente o acordo no formato solicitado."
+    ],
+    "escolha": {
+      "interview-me": "O resultado desejado ainda precisa ser definido.",
+      "grill-me": "Existe um plano inicial com premissas a desafiar.",
+      "grilling": "O autor quer submeter uma ideia ou decisão a questionamento direto.",
+      "grill-with-docs": "A discussão também deve gerar glossário e registro das decisões."
+    },
+    "validacao": "Há um resultado verificável e cada incerteza restante tem impacto e responsável definidos."
+  },
+  "transferencia-contexto": {
+    "titulo": "Transferir um trabalho em andamento",
+    "principal": "handoff",
+    "membros": [
+      "handoff",
+      "claude-handoff"
+    ],
+    "passos": [
+      "Resuma o pedido vigente e liste limites de acesso, decisões e alterações já aplicadas.",
+      "Associe cada afirmação importante a um caminho ou teste verificável. Exclua credenciais e dados pessoais desnecessários.",
+      "Indique a próxima ação e o resultado esperado. Se a delegação não estiver disponível, entregue o documento."
+    ],
+    "escolha": {
+      "handoff": "Entregar a uma pessoa ou agente um resumo reutilizável.",
+      "claude-handoff": "Retomar imediatamente com um agente em segundo plano em ambiente Claude compatível e mediante autorização."
+    },
+    "validacao": "O destinatário consegue reproduzir o estado atual e localizar a pendência sem ler o histórico inteiro."
+  },
+  "desktop-nativo": {
+    "titulo": "Operar aplicativos pela interface do sistema",
+    "principal": "agent-desktop",
+    "membros": [
+      "agent-desktop",
+      "agent-desktop-windows",
+      "agent-desktop-macos",
+      "agent-desktop-linux"
+    ],
+    "passos": [
+      "Confirme sistema, sessão, aplicativo e permissão da operação antes de começar.",
+      "Localize a janela e um controle identificável. Se a sessão não estiver acessível, registre o requisito ausente.",
+      "Realize uma ação por vez e observe o novo estado antes de continuar. Revalide o alvo após mudanças de janela."
+    ],
+    "escolha": {
+      "agent-desktop": "Ação na interface com o ambiente de acessibilidade pronto.",
+      "agent-desktop-windows": "Preparação e diagnóstico no Windows, inclusive sessão interativa e foco.",
+      "agent-desktop-macos": "Permissões e identidade de controles nativos no macOS.",
+      "agent-desktop-linux": "Verificação do barramento de acessibilidade e da sessão gráfica no Linux."
+    },
+    "validacao": "Um sinal visível do próprio aplicativo comprova o resultado. Um comando enviado sozinho não serve como prova."
+  },
+  "memoria-aprendizagem": {
+    "titulo": "Reutilizar padrões de trabalho por projeto",
+    "principal": "continuous-learning-v2",
+    "membros": [
+      "continuous-learning-v2",
+      "continuous-learning"
+    ],
+    "passos": [
+      "Identifique o projeto, os exemplos permitidos e a política de retenção. Não habilite captura de sessão por padrão.",
+      "Compare exemplos recorrentes e procure situações nas quais a regra proposta falharia.",
+      "Registre o padrão com exceções, evidência sanitizada e escopo do projeto. Peça autorização antes de ativar coleta persistente."
+    ],
+    "escolha": {
+      "continuous-learning-v2": "Fluxo atual para transformar padrões recorrentes em sugestões revisáveis.",
+      "continuous-learning": "Versão descontinuada. Consultar somente para identificar comportamento antigo durante uma migração."
+    },
+    "validacao": "A regra explica o exemplo positivo e rejeita um contraexemplo sem transferir contexto entre projetos."
+  },
+  "refino-prompt": {
+    "titulo": "Especificar instruções para uma ferramenta de IA",
+    "principal": "prompt-master",
+    "membros": [
+      "prompt-master",
+      "prompt-optimizer"
+    ],
+    "passos": [
+      "Identifique destinatário, tarefa, entradas e formato obrigatório de saída.",
+      "Retire redundâncias e separe requisitos confirmados de preferências. Inclua as restrições que mudam o resultado.",
+      "Redija uma instrução curta e teste-a mentalmente com uma entrada válida e outra incompleta."
+    ],
+    "escolha": {
+      "prompt-master": "Pedido explícito de criação ou adaptação para uma ferramenta de destino.",
+      "prompt-optimizer": "Diagnóstico de um rascunho e mapeamento para recursos ECC disponíveis."
+    },
+    "validacao": "O texto preserva o objetivo inicial, aponta a evidência de sucesso e orienta como tratar dados ausentes."
+  },
+  "pesquisa-evidencias": {
+    "titulo": "Pesquisar uma questão com fontes rastreáveis",
+    "principal": "research",
+    "membros": [
+      "research",
+      "research-ops",
+      "deep-research"
+    ],
+    "passos": [
+      "Delimite a pergunta, o intervalo de tempo e a fonte mais adequada para cada afirmação.",
+      "Procure evidências independentes. Registre datas, versão e trechos relevantes. Se uma ferramenta faltar, indique o alcance da pesquisa viável.",
+      "Confronte resultados divergentes e explicite o que foi observado e o que é inferência."
+    ],
+    "escolha": {
+      "research": "Responder com fontes primárias e produzir um registro Markdown.",
+      "research-ops": "Comparação ou recomendação sensível a mudanças recentes.",
+      "deep-research": "Síntese ampla com Firecrawl e Exa disponíveis e uso autorizado."
+    },
+    "validacao": "Cada conclusão material remete a uma fonte consultada e tem os limites de confiança visíveis."
+  },
+  "investigacao-erros": {
+    "titulo": "Reproduzir e corrigir uma falha",
+    "principal": "debugging-and-error-recovery",
+    "membros": [
+      "debugging-and-error-recovery",
+      "diagnosing-bugs"
+    ],
+    "passos": [
+      "Registre a diferença entre o esperado e o observado usando a menor reprodução possível.",
+      "Construa hipóteses concorrentes e escolha uma medição que as diferencie. Mude uma variável por vez.",
+      "Corrija a causa demonstrada e transforme a reprodução em teste de regressão."
+    ],
+    "escolha": {
+      "debugging-and-error-recovery": "Falha de teste, compilação ou comportamento inesperado com origem incerta.",
+      "diagnosing-bugs": "Defeito intermitente, causa difícil de isolar ou regressão de desempenho."
+    },
+    "validacao": "O teste falha antes da correção, passa depois e a verificação dos fluxos vizinhos não introduz novas falhas."
+  },
+  "desenvolvimento-testado": {
+    "titulo": "Implementar comportamento guiado por testes",
+    "principal": "test-driven-development",
+    "membros": [
+      "test-driven-development",
+      "tdd",
+      "tdd-workflow",
+      "laravel-tdd",
+      "django-tdd",
+      "springboot-tdd",
+      "quarkus-tdd"
+    ],
+    "passos": [
+      "Identifique a pilha e o comando de teste adotado no projeto. Especifique o novo comportamento pela interface pública.",
+      "Escreva primeiro um teste que falhe exatamente pela ausência desse comportamento. Faça a alteração mínima para passar.",
+      "Acrescente o caso limite mais importante, refatore e rode a suíte relevante. Registre cobertura quando houver uma meta aplicável."
+    ],
+    "escolha": {
+      "test-driven-development": "Ciclo incremental de teste, implementação e refatoração.",
+      "tdd": "Cortar a funcionalidade em fatias observáveis pela interface pública.",
+      "tdd-workflow": "Cobertura combinada de testes unitários, integração e ponta a ponta no fluxo ECC.",
+      "laravel-tdd": "Aplicação PHP com Laravel, Pest ou PHPUnit.",
+      "django-tdd": "Aplicação Django ou API REST com pytest-django.",
+      "springboot-tdd": "Projeto Spring Boot com JUnit e testes da camada web.",
+      "quarkus-tdd": "Projeto Quarkus com testes REST ou mensageria."
+    },
+    "validacao": "Há evidência da falha inicial e do sucesso posterior, com cobertura do fluxo esperado e de uma condição inválida."
+  },
+  "revisao-codigo": {
+    "titulo": "Revisar mudanças de código e riscos de regressão",
+    "principal": "code-review-and-quality",
+    "membros": [
+      "code-review-and-quality",
+      "code-review",
+      "flutter-dart-code-review",
+      "llamacpp-code-review"
+    ],
+    "passos": [
+      "Determine a base de comparação, o escopo da mudança e o comportamento prometido.",
+      "Leia o diff junto aos consumidores afetados. Verifique casos extremos, compatibilidade e lacunas de teste.",
+      "Confirme as suspeitas com uma reprodução ou análise do caminho de execução. Ordene achados pelo impacto."
+    ],
+    "escolha": {
+      "code-review-and-quality": "Revisão geral antes de integrar alterações.",
+      "code-review": "Comparar mudanças desde uma referência de Git com convenções e especificação do projeto.",
+      "flutter-dart-code-review": "Revisão de código móvel específico de Flutter e Dart.",
+      "llamacpp-code-review": "Revisão de mudanças no projeto llama.cpp e suas convenções."
+    },
+    "validacao": "Cada achado informa arquivo, linha, condição de disparo e consequência. Registre também os trechos que não puderam ser validados."
+  },
+  "checagem-entrega": {
+    "titulo": "Verificar uma implementação antes de concluir",
+    "principal": "verification-loop",
+    "membros": [
+      "verification-loop",
+      "verification-before-completion",
+      "laravel-verification",
+      "django-verification",
+      "springboot-verification",
+      "quarkus-verification"
+    ],
+    "passos": [
+      "Converta cada requisito em uma verificação e localize os comandos definidos pelo projeto.",
+      "Execute as verificações após a última alteração. Leia a saída e o código de retorno, inclusive avisos de testes ignorados.",
+      "Compare o artefato final à solicitação e separe resultados confirmados, falhas e etapas bloqueadas."
+    ],
+    "escolha": {
+      "verification-loop": "Executar as verificações previstas pelo próprio repositório.",
+      "verification-before-completion": "Conferir se as afirmações finais estão apoiadas em evidência atual.",
+      "laravel-verification": "Projeto Laravel com validação de ambiente, análise PHP e testes.",
+      "django-verification": "Projeto Django com verificação de migrações e testes Python.",
+      "springboot-verification": "Aplicação Spring Boot com processo Maven ou Gradle.",
+      "quarkus-verification": "Aplicação Quarkus com verificações específicas da pilha."
+    },
+    "validacao": "O relatório vincula cada requisito a uma evidência recente e não confunde sucesso parcial com conclusão integral."
+  },
+  "controle-versoes": {
+    "titulo": "Preparar uma alteração revisável em Git",
+    "principal": "git-workflow",
+    "membros": [
+      "git-workflow",
+      "git-workflow-and-versioning"
+    ],
+    "passos": [
+      "Identifique a branch, o destino e as mudanças preexistentes. Preserve o trabalho que não pertence à tarefa.",
+      "Separe as alterações por intenção e inspecione o diff de cada conjunto. Resolva conflitos com base no comportamento esperado.",
+      "Execute verificações e prepare uma descrição revisável. Confirme o escopo antes de publicar ou alterar histórico compartilhado."
+    ],
+    "escolha": {
+      "git-workflow": "Escolher estratégia de branches, histórico e integração.",
+      "git-workflow-and-versioning": "Separar alterações locais, resolver conflitos e organizar commits."
+    },
+    "validacao": "O diff final contém somente o escopo combinado e o estado das mudanças locais preexistentes continua conhecido."
+  },
+  "integracao-projeto": {
+    "titulo": "Apresentar uma base de código a novos colaboradores",
+    "principal": "codebase-onboarding",
+    "membros": [
+      "codebase-onboarding",
+      "understand-onboard",
+      "code-tour"
+    ],
+    "passos": [
+      "Confirme público, revisão do projeto e primeira tarefa que o leitor precisa realizar.",
+      "Trace um fluxo concreto da entrada ao resultado. Cite arquivos, símbolos e testes de apoio.",
+      "Ordene os passos pela dependência entre conceitos e conclua com uma alteração pequena e reversível."
+    ],
+    "escolha": {
+      "codebase-onboarding": "Gerar um guia de entrada a partir da estrutura real do projeto.",
+      "understand-onboard": "Produzir o guia a partir de um grafo existente e compatível com a revisão atual.",
+      "code-tour": "Entregar um roteiro navegável no formato CodeTour com âncoras em arquivos."
+    },
+    "validacao": "Um segundo leitor consegue seguir os caminhos indicados e executar o primeiro teste sem recorrer ao autor."
+  },
+  "medicao-desempenho": {
+    "titulo": "Medir e melhorar desempenho com uma referência",
+    "principal": "benchmark",
+    "membros": [
+      "benchmark",
+      "benchmark-optimization-loop",
+      "performance-optimization"
+    ],
+    "passos": [
+      "Fixe cenário, dados, ambiente, métrica, restrições e repetição mínima.",
+      "Meça a referência, localize o gargalo e altere uma causa provável por rodada.",
+      "Compare a distribuição das medições e repita os testes funcionais. Descarte ganhos que violem a qualidade exigida."
+    ],
+    "escolha": {
+      "benchmark": "Estabelecer uma linha de base de latência, execução ou renderização.",
+      "benchmark-optimization-loop": "Comparar variantes com objetivo e restrições definidos.",
+      "performance-optimization": "Encontrar gargalos antes de aplicar uma mudança no código."
+    },
+    "validacao": "O relatório informa condições, número de amostras, variação e resultado antes e depois da mudança."
+  },
+  "auditoria-navegador": {
+    "titulo": "Verificar um fluxo real de navegação",
+    "principal": "browser-qa",
+    "membros": [
+      "browser-qa",
+      "browser-testing-with-devtools"
+    ],
+    "passos": [
+      "Escolha o ambiente autorizado e descreva um percurso com estado inicial e resultado visível.",
+      "Execute o percurso com dados de teste, observando interface, erros do console e respostas de rede.",
+      "Reproduza o desvio na menor sequência de ações. Registre evidências sem dados privados."
+    ],
+    "escolha": {
+      "browser-qa": "Conferência de uma versão implantada com automação de navegador disponível.",
+      "browser-testing-with-devtools": "Inspeção de DOM, console e rede com Chrome DevTools MCP."
+    },
+    "validacao": "Cada etapa crítica tem estado observado e o relato de erro pode ser repetido por outro operador."
+  },
+  "acessibilidade-interface": {
+    "titulo": "Revisar acessibilidade de uma interface",
+    "principal": "accessibility",
+    "membros": [
+      "accessibility",
+      "accessibility-engineering",
+      "frontend-a11y"
+    ],
+    "passos": [
+      "Selecione um percurso essencial e identifique os estados normal, de erro e de sucesso.",
+      "Confira ordem de foco, nomes acessíveis, operação por teclado ou tecnologia assistiva, contraste e ampliação.",
+      "Corrija primeiro o que bloqueia a tarefa. Repita o percurso após a mudança e registre limitações dos testes automáticos."
+    ],
+    "escolha": {
+      "accessibility": "Projeto multiplataforma com telas web, iOS ou Android.",
+      "accessibility-engineering": "Auditar e corrigir problemas em uma página ou componente existente.",
+      "frontend-a11y": "Aplicar padrões no código React ou Next.js."
+    },
+    "validacao": "A pessoa alcança o resultado com controles identificáveis e recebe retorno perceptível sobre sucesso ou erro."
+  },
+  "acabamento-interface": {
+    "titulo": "Dar direção visual e acabamento a uma interface",
+    "principal": "impeccable",
+    "membros": [
+      "impeccable",
+      "design-taste-frontend",
+      "frontend-design-direction",
+      "unslop",
+      "make-interfaces-feel-better"
+    ],
+    "passos": [
+      "Identifique a ação principal e registre a tela atual em duas larguras representativas.",
+      "Defina uma hierarquia de texto, espaçamento e cor coerente com a identidade existente. Resolva os obstáculos mais importantes primeiro.",
+      "Verifique dados reais, texto longo, foco, carregamento e erro nas duas larguras. Compare o resultado à captura inicial."
+    ],
+    "escolha": {
+      "impeccable": "Revisar o conjunto da interface e priorizar mudanças de hierarquia, legibilidade e uso.",
+      "design-taste-frontend": "Construir ou redesenhar um site com direção visual específica e validação responsiva.",
+      "frontend-design-direction": "Definir uma direção compatível com as convenções ECC de uma interface em produção.",
+      "unslop": "Substituir padrões genéricos por escolhas próprias do produto.",
+      "make-interfaces-feel-better": "Aprimorar detalhes de tipografia, área de toque, bordas e estados sem redesenho amplo."
+    },
+    "validacao": "A ação principal é encontrável, o conteúdo continua legível e não há recortes ou sobreposições nos estados avaliados."
+  },
+  "revisao-movimento": {
+    "titulo": "Avaliar a necessidade e a qualidade de animações",
+    "principal": "review-animations",
+    "membros": [
+      "review-animations",
+      "improve-animations",
+      "find-animation-opportunities",
+      "remove-animations"
+    ],
+    "passos": [
+      "Vincule cada movimento a uma mudança de estado ou necessidade de compreensão.",
+      "Observe a transição em velocidade normal, em uso repetido e quando interrompida. Compare a alternativa de movimento reduzido.",
+      "Classifique cada ocorrência em manter, ajustar, remover ou acrescentar. Só altere o que estiver dentro do escopo solicitado."
+    ],
+    "escolha": {
+      "review-animations": "Analisar uma animação existente e apontar ajustes concretos.",
+      "improve-animations": "Auditar o conjunto e entregar um plano de implementação priorizado.",
+      "find-animation-opportunities": "Identificar oportunidades de movimento em uma inspeção somente de leitura.",
+      "remove-animations": "Reduzir ou retirar transições supérfluas quando a edição estiver autorizada."
+    },
+    "validacao": "O usuário reconhece o estado final e pode interromper ou repetir a ação sem perder a interação."
+  },
+  "animacao-react": {
+    "titulo": "Aplicar movimento em React e Next.js",
+    "principal": "motion-foundations",
+    "membros": [
+      "motion-foundations",
+      "motion-patterns",
+      "motion-advanced"
+    ],
+    "passos": [
+      "Verifique quais recursos de movimento o projeto já usa e localize a mudança de estado relevante.",
+      "Escolha o padrão mais simples que comunique a mudança. Mantenha o componente utilizável durante a transição.",
+      "Teste renderização inicial, interrupção, entrada repetida e preferência de redução de movimento."
+    ],
+    "escolha": {
+      "motion-foundations": "Definir parâmetros reutilizáveis, adaptação ao dispositivo e movimento reduzido.",
+      "motion-patterns": "Implementar transições recorrentes em componentes e navegação.",
+      "motion-advanced": "Resolver gestos, sequências imperativas ou animações de texto e SVG."
+    },
+    "validacao": "A interação alcança o mesmo resultado com movimento ligado ou reduzido e sem divergência de estado na inicialização."
+  },
+  "video-lancamento": {
+    "titulo": "Criar um vídeo de lançamento a partir de um produto",
+    "principal": "brag",
+    "membros": [
+      "brag",
+      "brag-slim"
+    ],
+    "passos": [
+      "Identifique o benefício a mostrar e capture um fluxo real com dados seguros.",
+      "Organize a sequência em situação inicial, ação e resultado. Faça som e tipografia reforçarem esses três momentos.",
+      "Exporte localmente quando possível. Confira legibilidade, sincronismo e autorização de uso de cada material."
+    ],
+    "escolha": {
+      "brag": "Projeto com materiais disponíveis e fluxo completo de produção em HyperFrames.",
+      "brag-slim": "Versão compacta para diretório ou site, com os materiais providenciados durante a produção."
+    },
+    "validacao": "A demonstração funciona sem som, o áudio está sincronizado e nenhuma publicação foi feita sem autorização."
+  },
+  "gravacao-demonstracao": {
+    "titulo": "Gravar uma demonstração reproduzível de uma interface web",
+    "principal": "ui-demo",
+    "membros": [
+      "ui-demo",
+      "llamacpp-ui-demo"
+    ],
+    "passos": [
+      "Escolha a tela inicial, a ação central, o resultado esperado e um conjunto de dados sem segredos.",
+      "Execute uma passagem de ensaio e confirme o resultado antes de gravar. Use transições guiadas por estados visíveis.",
+      "Grave o percurso, verifique o arquivo exportado e entregue os passos necessários para reproduzir a demonstração."
+    ],
+    "escolha": {
+      "ui-demo": "Gravação de um aplicativo web em uma sessão de teste com Playwright.",
+      "llamacpp-ui-demo": "Demonstração para Llama Chat ou Llama UI com o ambiente de testes do projeto llama.cpp."
+    },
+    "validacao": "O vídeo mostra a mudança real de estado, sem notificações pessoais ou segredos, e a sequência é repetível."
+  },
+  "layout-aula": {
+    "titulo": "Reutilizar um modelo visual em uma aula OpenMAIC",
+    "principal": "page-clone",
+    "membros": [
+      "page-clone",
+      "style-clone"
+    ],
+    "passos": [
+      "Confirme que o ambiente OpenMAIC está disponível e identifique os modelos autorizados.",
+      "Associe cada seção ao layout que melhor acomoda seu conteúdo. Preserve os elementos de orientação comuns.",
+      "Crie uma cópia de trabalho, substitua o conteúdo e renderize uma prévia de cada página afetada."
+    ],
+    "escolha": {
+      "page-clone": "Recriar uma página a partir de outra já existente no curso.",
+      "style-clone": "Aplicar layouts de um conjunto de materiais autorizados a um curso novo."
+    },
+    "validacao": "O material original permanece íntegro e a prévia não exibe cortes, texto antigo ou elementos sobrepostos."
+  },
+  "diagnostico-seo": {
+    "titulo": "Diagnosticar visibilidade de páginas nos mecanismos de busca",
+    "principal": "seo-audit",
+    "membros": [
+      "seo-audit",
+      "seo"
+    ],
+    "passos": [
+      "Selecione URLs representativas e estabeleça o período e a métrica de comparação.",
+      "Verifique o que é servido, as diretivas de indexação, os links internos e a correspondência do conteúdo com a intenção.",
+      "Priorize achados por alcance e efeito esperado. Registre uma verificação imediata e outra após nova coleta de dados."
+    ],
+    "escolha": {
+      "seo-audit": "Investigar queda de tráfego, indexação e configuração de páginas específicas.",
+      "seo": "Planejar e aplicar melhorias técnicas e editoriais dentro do escopo autorizado."
+    },
+    "validacao": "Cada conclusão está ligada a uma página e a uma medição. Diferencie correção observada de projeção de tráfego."
+  },
+  "conteudo-social": {
+    "titulo": "Adaptar uma mensagem para múltiplas redes",
+    "principal": "social",
+    "membros": [
+      "social",
+      "content-engine",
+      "crosspost"
+    ],
+    "passos": [
+      "Identifique o público de cada canal e separe os fatos obrigatórios dos elementos adaptáveis.",
+      "Reescreva abertura, formato e chamada de cada versão de acordo com o canal, preservando a alegação central.",
+      "Verifique limites, links e material visual. Entregue os rascunhos para revisão separada da publicação."
+    ],
+    "escolha": {
+      "social": "Definir pauta, perfil, formato e conteúdo orgânico por rede.",
+      "content-engine": "Construir uma sequência editorial reutilizável em vários canais.",
+      "crosspost": "Adaptar um conteúdo já pronto às convenções de canais específicos."
+    },
+    "validacao": "As versões são reconhecíveis como a mesma mensagem, respeitam cada formato e contêm apenas alegações sustentadas."
+  },
+  "aprendizado-codigo": {
+    "titulo": "Explicar uma base de código a partir de um grafo",
+    "principal": "understand-chat",
+    "membros": [
+      "understand-chat",
+      "understand-explain"
+    ],
+    "passos": [
+      "Confirme a existência do grafo, a revisão associada e o conceito a explicar.",
+      "Localize os nós relacionados e confira os pontos decisivos no código atual. Identifique divergências com o grafo.",
+      "Explique um percurso com entradas, transformações, saídas e referências. Separe fatos observados de hipóteses."
+    ],
+    "escolha": {
+      "understand-chat": "Pergunta pontual sobre o projeto e suas relações.",
+      "understand-explain": "Análise detalhada de um arquivo, símbolo ou fluxo."
+    },
+    "validacao": "Um leitor consegue seguir a explicação até os arquivos e símbolos reais da revisão consultada."
+  }
+}

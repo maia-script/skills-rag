@@ -1,0 +1,163 @@
+{
+  "understand": {
+    "passos": [
+      "Identifique a revisão, os pontos de entrada e as pastas de código mantidas pela equipe.",
+      "Modele módulos e dependências usando referências observadas. Registre a revisão do grafo e destaque os vínculos inferidos."
+    ],
+    "validacao": "Siga do ponto de entrada até uma dependência e confira os dois caminhos no repositório."
+  },
+  "understand-diff": {
+    "passos": [
+      "Compare a revisão-base do grafo com a base do PR. Se faltar um grafo compatível, mapeie a base primeiro.",
+      "Relacione as mudanças aos chamadores e testes afetados. Ordene os riscos pelo impacto e indique incertezas."
+    ],
+    "validacao": "Cada risco aponta para um arquivo alterado, um consumidor e um teste possível."
+  },
+  "laravel-plugin-discovery": {
+    "passos": [
+      "Leia as restrições de PHP e Laravel no projeto e confira as versões resolvidas no lockfile.",
+      "Verifique o acesso ao LaraPlugins MCP. Procure candidatos saudáveis por recurso e versão, depois confira manutenção e compatibilidade de cada opção."
+    ],
+    "validacao": "Compare requisitos e datas com o projeto. Se a consulta estiver indisponível, indique os dados que faltam sem presumir compatibilidade."
+  },
+  "prototype": {
+    "passos": [
+      "Formule a hipótese de lógica e defina um caso que a refutaria.",
+      "Isole a regra em um protótipo descartável. Experimente o fluxo normal e um caso limite e registre os resultados."
+    ],
+    "validacao": "Declare o que a hipótese explicou e o que ainda requer validação."
+  },
+  "emil-prototype": {
+    "passos": [
+      "Fixe o conteúdo e a tarefa do usuário. Escolha uma variável visual para comparar.",
+      "Construa alternativas nas mesmas dimensões e mantenha o estado ao alternar entre elas."
+    ],
+    "validacao": "Compare as variantes em uma tela estreita e com teclado. Anote qual opção ajuda na tarefa e por quê."
+  },
+  "gestures": {
+    "passos": [
+      "Relacione a posição do gesto ao movimento do painel, incluindo seus limites.",
+      "Use velocidade e distância para decidir o repouso e permita retomar a partir da posição visível."
+    ],
+    "validacao": "Arraste, solte e volte a tocar durante a animação. O painel deve acompanhar o dedo sem saltar."
+  },
+  "fix-layout-shift": {
+    "passos": [
+      "Grave a sequência de carregamento e localize o primeiro elemento que muda de posição.",
+      "Reserve espaço para mídia e conteúdo assíncrono e alinhe as métricas das fontes de reserva."
+    ],
+    "validacao": "Repita com cache frio, mesma largura e rede lenta. Compare o deslocamento e a posição dos controles."
+  },
+  "obsidian-markdown": {
+    "passos": [
+      "Leia uma nota vizinha para identificar convenções de título, propriedades, links e tags.",
+      "Redija o texto com links internos para notas existentes e separe tópicos e metadados."
+    ],
+    "validacao": "Confira a visualização no leitor e identifique links órfãos e propriedades repetidas."
+  },
+  "obsidian-cli": {
+    "passos": [
+      "Confirme o cofre aberto e se a CLI consegue identificar a instância correta.",
+      "Comece por uma consulta de leitura no cofre e limite o escopo à pasta solicitada."
+    ],
+    "validacao": "Compare os caminhos retornados com uma nota conhecida antes de planejar mudanças."
+  },
+  "ab-testing": {
+    "passos": [
+      "Fixe hipótese, unidade de sorteio, controle, métrica primária e proteção contra efeitos colaterais.",
+      "Defina amostra e regra de parada antes de examinar resultados. Trate alocações e exposições separadamente."
+    ],
+    "validacao": "Confira proporção entre grupos, duplicidade de participantes e intervalo de incerteza do efeito."
+  },
+  "conversion-tracking": {
+    "passos": [
+      "Defina a ação que conta como conversão, a origem e o identificador do evento.",
+      "Mapeie o ponto de disparo respeitando o consentimento e teste em ambiente de depuração."
+    ],
+    "validacao": "Uma ação válida gera um evento. Recarregar a página e cancelar a ação não devem inflar o total."
+  },
+  "iterative-retrieval": {
+    "passos": [
+      "Decomponha o pedido e registre o que falta para responder a cada parte.",
+      "Recupere as fontes mais relevantes e use as lacunas para refinar a próxima consulta. Elimine trechos já vistos."
+    ],
+    "validacao": "Pare ao cobrir as perguntas ou quando uma rodada não trouxer evidência nova. Relate as lacunas restantes."
+  },
+  "context-budget": {
+    "passos": [
+      "Estime a janela disponível e reserve espaço para saída, ferramentas e instruções fixas.",
+      "Ordene os trechos por utilidade e retire sobreposições antes de resumir os menos relevantes."
+    ],
+    "validacao": "Confira o total e teste se o contexto preservou restrições, decisões e referências necessárias."
+  },
+  "content-hash-cache-pattern": {
+    "passos": [
+      "Identifique quais bytes e opções de processamento determinam o resultado.",
+      "Combine a impressão do conteúdo com a versão do processador na chave de cache. Grave o resultado completo de forma atômica."
+    ],
+    "validacao": "Repita com a mesma entrada e depois com um byte ou parâmetro alterado. Só o primeiro caso deve reaproveitar o resultado."
+  },
+  "video-editing": {
+    "passos": [
+      "Assista aos brutos, anote falas e pausas com timecodes e identifique os trechos que sustentam a história.",
+      "Monte uma sequência preservando o ritmo da fala. Ajuste a continuidade visual e o fundo de áudio nas emendas."
+    ],
+    "validacao": "Confira início, emendas e encerramento com fones, depois valide duração, sincronismo e formato da exportação."
+  },
+  "captions-overlay": {
+    "passos": [
+      "Alinhe a transcrição ao áudio e divida por unidades curtas de sentido.",
+      "Posicione o texto respeitando rostos, controles da plataforma, contraste e área segura."
+    ],
+    "validacao": "Reproduza sem som em tamanho de celular. Confira leitura, quebras e sincronia nos cortes."
+  },
+  "moonshine-voice": {
+    "passos": [
+      "Confirme o idioma, a disponibilidade do modelo local e o formato do áudio.",
+      "Transcreva um trecho de referência antes da gravação completa. Marque tempos e palavras incertas."
+    ],
+    "validacao": "Compare com a fala original e revise nomes próprios, números e sobreposições."
+  },
+  "read-arxiv-paper": {
+    "passos": [
+      "Identifique o ID e a versão da publicação e localize a pergunta de pesquisa.",
+      "Compare as afirmações centrais com o método, as tabelas e as limitações do artigo."
+    ],
+    "validacao": "Associe cada conclusão a uma seção ou figura e distinga resultado medido de hipótese."
+  },
+  "marketing-campaign": {
+    "passos": [
+      "Defina público, comportamento desejado, prazo e métrica principal.",
+      "Relacione canais, peças, responsáveis e datas com uma mensagem comum e um próximo passo."
+    ],
+    "validacao": "Confira se cada peça aponta para o destino correto e se o resultado pode ser medido por canal."
+  },
+  "docker-patterns": {
+    "passos": [
+      "Liste os serviços, portas internas, volumes persistentes e variáveis exigidas.",
+      "Modele a rede privada do Compose e os testes de prontidão sem incluir segredos no arquivo."
+    ],
+    "validacao": "Valide a configuração e confira se a aplicação tolera o reinício do banco em ambiente de teste."
+  },
+  "kubernetes-patterns": {
+    "passos": [
+      "Identifique o comportamento da aplicação durante a inicialização e quando uma dependência falha.",
+      "Separe os sinais de prontidão e de vida, ajustando intervalos e limites ao tempo real de resposta."
+    ],
+    "validacao": "Em ambiente isolado, confira se uma dependência indisponível retira tráfego sem causar reinícios desnecessários."
+  },
+  "inventory-demand-planning": {
+    "passos": [
+      "Uniformize a unidade, a demanda histórica, a variação e o prazo de reposição por item e local.",
+      "Estime o consumo no prazo de entrega e acrescente a reserva conforme o nível de serviço adotado."
+    ],
+    "validacao": "Simule rupturas e excesso com períodos anteriores e registre as hipóteses do cálculo."
+  },
+  "i18n-sync": {
+    "passos": [
+      "Defina o idioma de referência e compare as chaves completas por localidade.",
+      "Agrupe chaves faltantes, excedentes e mensagens com variáveis ou plurais divergentes."
+    ],
+    "validacao": "Valide os arquivos e confira se cada mensagem traduzida preserva os parâmetros da original."
+  }
+}
