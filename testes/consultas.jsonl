@@ -1,0 +1,24 @@
+{"q":"Quero encontrar pacote PHP compatível com Laravel","ids":["laravel-plugin-discovery"]}
+{"q":"Escrever testes Pest para Laravel","ids":["laravel-tdd"]}
+{"q":"Mapear um repositório e gerar grafo de código","ids":["understand"]}
+{"q":"Analisar impacto de mudanças em PR","ids":["understand-diff"]}
+{"q":"Comparar versões de interface","ids":["emil-prototype"]}
+{"q":"Validar hipótese de lógica com protótipo","ids":["prototype"]}
+{"q":"Gravar demonstração de aplicativo web","ids":["ui-demo"]}
+{"q":"Demonstrar mudanças no Llama Chat","ids":["llamacpp-ui-demo"]}
+{"q":"Cortar brutos e editar filmagens","ids":["video-editing"]}
+{"q":"Posicionar legendas","ids":["captions-overlay"]}
+{"q":"Ler artigo arXiv","ids":["read-arxiv-paper"]}
+{"q":"Anotações em Markdown no Obsidian","ids":["obsidian-markdown"]}
+{"q":"Gerir cofre pela linha de comando Obsidian","ids":["obsidian-cli"]}
+{"q":"Transcrever áudio localmente","ids":["moonshine-voice"]}
+{"q":"Recuperar contexto em etapas para RAG","ids":["iterative-retrieval"]}
+{"q":"Buscar pacote para Laravel","ids":["laravel-plugin-discovery"]}
+{"q":"Quero testar uma aplicação Laravel com PHPUnit","ids":["laravel-tdd"]}
+{"q":"Como fazer cache de arquivos por conteúdo?","ids":["content-hash-cache-pattern"]}
+{"q":"Como medir a conversão do meu site?","ids":["conversion-tracking"]}
+{"q":"Como planejar campanha de marketing?","ids":["marketing-campaign"]}
+{"q":"Quero criar um grafo do meu repo","ids":["understand"]}
+{"q":"Gere legendas para o vídeo","ids":["captions-overlay"]}
+{"q":"Testar a hipótese de um modelo lógico","ids":["prototype"]}
+{"q":"Quero organizar as notas do Obsidian com tags em Markdown","ids":["obsidian-markdown"]}

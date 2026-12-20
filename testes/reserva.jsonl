@@ -1,0 +1,30 @@
+{"q":"Minha conversa com o agente está chegando ao limite. Em qual ponto entre a pesquisa e a implementação vale a pena compactar o contexto manualmente?","ids":["strategic-compact"]}
+{"q":"O conselho de agentes já redigiu uma decisão. Como pedir a outro modelo uma crítica independente desse rascunho, só depois da minha autorização?","ids":["council-multi-model"]}
+{"q":"Quero uma auditoria de qualidade só das skills e dos comandos do Claude que mudaram desde a última revisão.","ids":["skill-stocktake"]}
+{"q":"Escolhemos PostgreSQL no lugar de MySQL. Registre essa decisão de arquitetura em Markdown, com as alternativas e as consequências, no índice de ADRs.","ids":["architecture-decision-records"]}
+{"q":"Como agendar a geração de relatórios em segundo plano no meu projeto Django usando o Celery Beat?","ids":["django-celery"]}
+{"q":"No app em Swift, duas tarefas podem gravar o mesmo arquivo. Desenhe uma camada de persistência com um actor que também cuide do cache em memória.","ids":["swift-actor-persistence"]}
+{"q":"Olhe o que já está no stage e proponha uma mensagem de commit com o tipo e o escopo certos, seguindo a convenção do projeto.","ids":["conventional-commit-review"]}
+{"q":"Escreva testes em Go para esta função de frete, com uma tabela de casos e um subteste por destino.","ids":["golang-testing"]}
+{"q":"Preciso testar de ponta a ponta a janela de cadastro de um programa WPF no Windows usando pywinauto.","ids":["windows-desktop-e2e"]}
+{"q":"Como configurar o bloqueio do estado remoto no Terraform pra evitar que dois colegas apliquem mudanças ao mesmo tempo?","ids":["terraform-patterns"]}
+{"q":"O instalador do nosso aplicativo Python para Windows ficou enorme. Como enxugar as DLLs antes de empacotar com o Inno Setup?","ids":["generating-python-installer"]}
+{"q":"Quero instrumentar a API com logs, métricas e rastreamento de requisições para descobrir onde os pedidos ficam lentos em produção.","ids":["observability-and-instrumentation"]}
+{"q":"O painel mostra 823 cadastros e o CSV do mesmo mês traz 798. Consegue reconciliar os números e explicar os 25 de diferença?","ids":["metric-reconciliation"]}
+{"q":"Desenhe o fluxo de recomendação que escolhe os dez artigos mais relevantes para o feed de cada leitor.","ids":["recsys-pipeline-architect"]}
+{"q":"Tenho uma lista de DOIs de artigos de várias áreas. Como consultar o OpenAlex para obter o número de citações e os links de acesso aberto?","ids":["scientific-db-openalex-database"]}
+{"q":"Gere ícones em PNG a partir de SF Symbols para o catálogo de recursos do meu projeto iOS no Xcode.","ids":["ios-icon-gen"]}
+{"q":"O menu lateral ignora o clique de fechar enquanto ainda está abrindo. Faça a animação aceitar a interrupção sem dar um salto.","ids":["interrupt-ui"]}
+{"q":"Tem animação demais nessa tela. Remova os efeitos decorativos que atrasam a navegação pelo teclado.","ids":["remove-animations"]}
+{"q":"Transforme o resumo semanal de mudanças em Markdown num vídeo quadrado de até um minuto com a identidade da marca.","ids":["changelog-video"]}
+{"q":"No vídeo de lançamento da interface, quero um cursor grande estilo macOS entrando pela lateral e guiando o olhar até o botão de compra.","ids":["oversized-cursor"]}
+{"q":"Faça uma animação didática em Manim que mostre como a inclinação da reta tangente varia ao longo de uma parábola.","ids":["manim-video"]}
+{"q":"Como oferecer uma pausa na assinatura durante o cancelamento para reduzir a perda de clientes do nosso SaaS?","ids":["churn-prevention"]}
+{"q":"Ajude a escolher quais criadores de conteúdo fazem sentido para uma parceria paga com nossa marca de mochilas.","ids":["influencer-marketing"]}
+{"q":"Redesenhe a tela de upgrade que aparece dentro do aplicativo quando o usuário esgota a cota do plano gratuito.","ids":["paywalls"]}
+{"q":"Monte um mapa mental das minhas notas do Obsidian em um arquivo .canvas, com grupos e setas ligando os conceitos.","ids":["json-canvas"]}
+{"q":"Planeje uma sequência de aulas no OpenMAIC em que a turma revisite frações em níveis crescentes de complexidade, seguindo a proposta de Bruner.","ids":["spiral-curriculum"]}
+{"q":"Acrescente os slides do PowerPoint que enviei à aula que já criei, mantendo a diagramação e o título atual da aula.","ids":["pptx-import"]}
+{"q":"Como ordenar os lotes na linha de produção para diminuir o tempo perdido com trocas de ferramenta entre os pedidos?","ids":["production-scheduling"]}
+{"q":"Monte uma triagem de produtos devolvidos para o estoque decidir o que volta à venda, o que vai para reparo e o que deve ser descartado.","ids":["returns-reverse-logistics"]}
+{"q":"Um lote de peças ficou fora da tolerância. Estruture a investigação da não conformidade pelo método dos cinco porquês.","ids":["quality-nonconformance"]}

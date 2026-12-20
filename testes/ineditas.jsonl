@@ -1,0 +1,30 @@
+{"q":"Meu agente encontrou só uma parte do contexto na primeira busca. Como ele pode refinar as próximas consultas até cobrir as lacunas?","ids":["iterative-retrieval"]}
+{"q":"Quanto espaço de contexto ainda tenho nesta sessão do Codex? Quero consultar o medidor nativo.","ids":["context-budget"]}
+{"q":"Prepare um documento de passagem desta conversa para outro agente assumir o trabalho amanhã.","ids":["handoff"]}
+{"q":"Nosso projeto roda PHP 8.3. Quais extensões de autenticação para Laravel ainda recebem manutenção e aceitam essa versão?","ids":["laravel-plugin-discovery"]}
+{"q":"Sou novo neste repositório e queria visualizar as relações entre os módulos num mapa interativo do código.","ids":["understand"]}
+{"q":"Faça um protótipo descartável para eu conferir se a lógica de transição entre estados de um pedido funciona.","ids":["prototype"]}
+{"q":"No Laravel, cubra as respostas HTTP dessa rota usando Pest e uma fábrica de usuários.","ids":["laravel-tdd"]}
+{"q":"Examine o diff deste pull request e me diga quais outros componentes podem quebrar com a mudança.","ids":["understand-diff"]}
+{"q":"Quero parametrizar os casos do meu teste Python com pytest e reaproveitar a mesma fixture.","ids":["python-testing"]}
+{"q":"Monte um arquivo Docker Compose para subir minha aplicação e o banco juntos no ambiente de desenvolvimento.","ids":["docker-patterns"]}
+{"q":"Use a CLI gh para organizar as issues abertas no GitHub por rótulo e responsável.","ids":["github-ops"]}
+{"q":"Revise a configuração de readiness e liveness do meu serviço no manifesto do Kubernetes.","ids":["kubernetes-patterns"]}
+{"q":"Pode ler o trabalho neste link do arXiv e explicar a contribuição central do artigo?","ids":["read-arxiv-paper"]}
+{"q":"O processamento de arquivos é caro. Como reutilizo o resultado quando o conteúdo é o mesmo e só mudou o nome do arquivo?","ids":["content-hash-cache-pattern"]}
+{"q":"Essa consulta analítica do ClickHouse está lenta. Otimize a agregação dos dados por dia.","ids":["clickhouse-io"]}
+{"q":"Mostre três propostas visuais diferentes do mesmo formulário com um seletor para alternar entre elas e escolher a melhor interface.","ids":["emil-prototype"]}
+{"q":"Quando as imagens carregam, o botão de comprar pula para baixo. Corrija esse deslocamento de layout.","ids":["fix-layout-shift"]}
+{"q":"Quero que o painel de baixo acompanhe meu dedo enquanto arrasto e permita interromper o gesto no meio.","ids":["gestures"]}
+{"q":"Capture em WebM um passeio pelo meu aplicativo web com o ponteiro visível, usando Playwright.","ids":["ui-demo"]}
+{"q":"Grave para o PR um vídeo que mostre a nova conversa no Llama Chat, dentro de ui/apps/chat.","ids":["llamacpp-ui-demo"]}
+{"q":"Preciso transformar a fala captada no microfone em texto no próprio dispositivo, mesmo sem conexão.","ids":["moonshine-voice"]}
+{"q":"Cada venda na minha loja está aparecendo duas vezes no GA4. Descubra por que o evento de compra está duplicado.","ids":["conversion-tracking"]}
+{"q":"Quantos visitantes preciso em cada variante do meu experimento A/B para saber se a diferença entre as páginas é significativa?","ids":["ab-testing"]}
+{"q":"Como o efeito de ancoragem influencia a percepção do preço por quem compra?","ids":["marketing-psychology"]}
+{"q":"Escreva uma nota do Obsidian com propriedades, links internos e um bloco de destaque na sintaxe do aplicativo.","ids":["obsidian-markdown"]}
+{"q":"Liste pelo terminal as tarefas pendentes do cofre que já está aberto no Obsidian.","ids":["obsidian-cli"]}
+{"q":"Monte uma visualização em cartões no arquivo .base do Obsidian, filtrada pelas notas deste mês.","ids":["obsidian-bases"]}
+{"q":"Consulte o ticket no Jira e resuma os critérios de aceitação que estão lá.","ids":["jira-integration"]}
+{"q":"Sincronize as chaves ausentes nos arquivos JSON de tradução do aplicativo em português e espanhol.","ids":["i18n-sync"]}
+{"q":"Calcule o estoque de segurança e o ponto de reposição para cada filial com base na demanda semanal.","ids":["inventory-demand-planning"]}
